@@ -1,0 +1,33 @@
+
+
+
+
+body{
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('7.jpg')no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+/* Mobile-first */
+body {
+  font-size: 14px;
+}
+
+/* Desktop styles */
+@media (min-width: 1024px) {
+  body {
+    font-size: 18px;
+  }
+}
+
+    
+
+
+ 
+      
